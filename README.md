@@ -1,36 +1,61 @@
-# 💫 About Me:
-👋 Hi there! I’m **Biruk Gebru Jember**
-<br>💻 **Junior Machine Learning Engineer** | **Executive Director @ EYNCCC** | **GDG on Campus Lead @ AAU**
-<br>🎓 **Computer Science Senior** at Addis Ababa University (Class of 2026)
-<br>🚀 Focused on **Machine Learning Optimization**, **High-Performance Backend (Rust)**, and **Full-stack AI Orchestration**
-<br>🌱 Building at the intersection of **Technology** and **Climate Advocacy**
-<br>🦀 Rust Enthusiast | Web3 Explorer | Community Builder
-<br>📫 Let’s connect and build something impactful!
+```
+biruk@dev ~ $ whoami
+```
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/biruk-gebru-kargb/) 
+# Biruk Gebru Jember
 
-# 💻 Tech Stack:
+**Full-Stack AI Developer** — building intelligent systems and shipping polished products.
 
-### 🧠 Machine Learning & Data Science
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![Scikit-Learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![HuggingFace](https://img.shields.io/badge/%F0%9F%A4%97-Hugging%20Face-orange?style=for-the-badge) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
+Currently finishing a CS degree at Addis Ababa University (Jul 2026), working as a Junior AI Engineer, and completing a 12-week ML engineering track at 10 Academy with Distinction.
 
-### 🦀 Systems & Backend
-![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Next.js](https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-
-### 📱 Mobile & Web3
-![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Web3](https://img.shields.io/badge/Web3-3B82F6?style=for-the-badge&logo=web3dotjs&logoColor=white)
-
-# 🏆 Key Achievements & Projects:
-* **1st Place Winner:** Virtual Cursor & GPT-5 Build Challenge (Project **LockIn**).
-* **Executive Leadership:** Directing the **Ethiopian Youth Negotiators on Climate Change Convention (EYNCCC)**.
-* **ML Optimization:** Conducted performance analysis on model latency and local deployment for production AI.
-* **Community:** Leading **GDG on Campus AAU**, organizing Tech Fests and hackathons.
-
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Biruk-gebru&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=Biruk-gebru&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Biruk-gebru&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+I work across the full stack: Python pipelines, React/Next.js frontends, Flutter apps, and the AI layer in between.
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Biruk-gebru&icon=0&color=0)](https://visitcount.itsvg.in)
+
+### Stack
+
+**AI / ML**
+
+![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=4ade80)
+![PyTorch](https://img.shields.io/badge/PyTorch-0d1117?style=flat-square&logo=pytorch&logoColor=4ade80)
+![LangChain](https://img.shields.io/badge/LangChain-0d1117?style=flat-square&logo=chainlink&logoColor=4ade80)
+![HuggingFace](https://img.shields.io/badge/HuggingFace-0d1117?style=flat-square&logo=huggingface&logoColor=4ade80)
+![MLflow](https://img.shields.io/badge/MLflow-0d1117?style=flat-square&logo=mlflow&logoColor=4ade80)
+![Dagster](https://img.shields.io/badge/Dagster-0d1117?style=flat-square&logo=dagster&logoColor=4ade80)
+
+**Web & Backend**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=flat-square&logo=typescript&logoColor=60a5fa)
+![React](https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=60a5fa)
+![Next.js](https://img.shields.io/badge/Next.js-0d1117?style=flat-square&logo=nextdotjs&logoColor=60a5fa)
+![FastAPI](https://img.shields.io/badge/FastAPI-0d1117?style=flat-square&logo=fastapi&logoColor=60a5fa)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=flat-square&logo=postgresql&logoColor=60a5fa)
+![Docker](https://img.shields.io/badge/Docker-0d1117?style=flat-square&logo=docker&logoColor=60a5fa)
+
+**Mobile & Systems**
+
+![Flutter](https://img.shields.io/badge/Flutter-0d1117?style=flat-square&logo=flutter&logoColor=fbbf24)
+![Dart](https://img.shields.io/badge/Dart-0d1117?style=flat-square&logo=dart&logoColor=fbbf24)
+![Rust](https://img.shields.io/badge/Rust-0d1117?style=flat-square&logo=rust&logoColor=fbbf24)
+
+---
+
+### Selected work
+
+| Project | What it is |
+|---|---|
+| [metta-learner-playground](https://github.com/Biruk-gebru/metta-learner-playground) | MeTTa / Hyperon experiments — symbolic AI for the OpenCog ecosystem |
+| [Causal-Gene-Prediction-and-Validation-with-LLMs](https://github.com/Biruk-gebru/Causal-Gene-Prediction-and-Validation-with-LLMs) | LLM-assisted causal gene prediction pipeline |
+| [clawGate](https://github.com/Biruk-gebru/clawGate) | Rust project — systems-level work |
+| [A2SVBirukG](https://github.com/Biruk-gebru/A2SVBirukG) | Competitive programming & algorithms practice |
+
+---
+
+### GitHub stats
+
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=Biruk-gebru&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true&icon_color=4ade80&title_color=4ade80&text_color=8b949e&bg_color=0d1117" />
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Biruk-gebru&layout=compact&theme=github_dark&hide_border=true&title_color=4ade80&text_color=8b949e&bg_color=0d1117&langs_count=6" />
+
+---
+
+`birukjember2004@gmail.com` · [linkedin.com/in/biruk-g-jember](https://www.linkedin.com/in/biruk-g-jember/) · [birukjember.dev](https://birukjember.dev)
