@@ -4,11 +4,11 @@ biruk@dev ~ $ whoami
 
 # Biruk Gebru Jember
 
-**Full-Stack AI Developer** — building intelligent systems and shipping polished products.
+**Full-Stack AI Developer** | A full-stack engineer who loves systems that actually work and work smart.
 
-Currently finishing a CS degree at Addis Ababa University (Jul 2026), working as a Junior AI Engineer, and completing a 12-week ML engineering track at 10 Academy with Distinction.
+CS student at Addis Ababa University (Jul 2026). Graduated with Distinction from the Kifiya AI Mastery program at 10 Academy. Currently building AI-powered products and looking for the next hard problem.
 
-I work across the full stack: Python pipelines, React/Next.js frontends, Flutter apps, and the AI layer in between.
+Python to TypeScript to Flutter. I go wherever the stack needs to go.
 
 ---
 
