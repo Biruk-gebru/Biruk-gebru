@@ -53,8 +53,14 @@ I work across the full stack: Python pipelines, React/Next.js frontends, Flutter
 
 ### GitHub stats
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=Biruk-gebru&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true&icon_color=4ade80&title_color=4ade80&text_color=8b949e&bg_color=0d1117" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Biruk-gebru&layout=compact&theme=github_dark&hide_border=true&title_color=4ade80&text_color=8b949e&bg_color=0d1117&langs_count=6" />
+<div align="center">
+  <img height="155" src="https://github-readme-stats.vercel.app/api?username=Biruk-gebru&show_icons=true&hide_border=true&theme=transparent&title_color=4ade80&icon_color=4ade80&text_color=8b949e&include_all_commits=true&count_private=true" />
+  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Biruk-gebru&layout=compact&hide_border=true&theme=transparent&title_color=4ade80&text_color=8b949e&langs_count=6" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=Biruk-gebru&theme=transparent&hide_border=true&stroke=30363d&ring=4ade80&fire=4ade80&currStreakLabel=4ade80&sideLabels=8b949e&dates=8b949e&currStreakNum=e6edf3&sideNums=e6edf3&background=00000000" />
+</div>
 
 ---
 
