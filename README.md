@@ -54,8 +54,8 @@ I work across the full stack: Python pipelines, React/Next.js frontends, Flutter
 ### GitHub stats
 
 <div align="center">
-  <img height="155" src="https://github-readme-stats.vercel.app/api?username=Biruk-gebru&show_icons=true&hide_border=true&theme=transparent&title_color=4ade80&icon_color=4ade80&text_color=8b949e&include_all_commits=true&count_private=true" />
-  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Biruk-gebru&layout=compact&hide_border=true&theme=transparent&title_color=4ade80&text_color=8b949e&langs_count=6" />
+  <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Biruk-gebru&theme=github_dark" />
+  <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Biruk-gebru&theme=github_dark" />
 </div>
 
 <div align="center">
