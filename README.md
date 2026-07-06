@@ -40,17 +40,6 @@ Python to TypeScript to Flutter. I go wherever the stack needs to go.
 
 ---
 
-### Selected work
-
-| Project | What it is |
-|---|---|
-| [metta-learner-playground](https://github.com/Biruk-gebru/metta-learner-playground) | MeTTa / Hyperon experiments — symbolic AI for the OpenCog ecosystem |
-| [Causal-Gene-Prediction-and-Validation-with-LLMs](https://github.com/Biruk-gebru/Causal-Gene-Prediction-and-Validation-with-LLMs) | LLM-assisted causal gene prediction pipeline |
-| [clawGate](https://github.com/Biruk-gebru/clawGate) | Rust project — systems-level work |
-| [A2SVBirukG](https://github.com/Biruk-gebru/A2SVBirukG) | Competitive programming & algorithms practice |
-
----
-
 ### GitHub stats
 
 <div align="center">
