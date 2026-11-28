@@ -6,7 +6,7 @@ biruk@dev ~ $ whoami
 
 **Full-Stack AI Developer** | A full-stack engineer who loves systems that actually work and work smart.
 
-CS student at Addis Ababa University (Jul 2026). Graduated with Distinction from the Kifiya AI Mastery program at 10 Academy. Currently building AI-powered products and looking for the next hard problem.
+Computer Science graduate from Addis Ababa University (2026), and Kifiya AI Mastery graduate with Distinction from 10 Academy. Currently building AI-powered products and looking for the next hard problem.
 
 Python to TypeScript to Flutter. I go wherever the stack needs to go.
 
@@ -40,6 +40,17 @@ Python to TypeScript to Flutter. I go wherever the stack needs to go.
 
 ---
 
+### Featured
+
+- [**Tali**](https://github.com/Biruk-gebru/Tali): Amharic/English meeting assistant. Speaker diarization, ASR and LLM summaries (FastAPI, Next.js, Supabase)
+- [**via-porta**](https://github.com/Biruk-gebru/via-porta): reverse proxy and API gateway in Rust, 71k req/s at 1.8 ms p99
+- [**iter**](https://github.com/Biruk-gebru/iter): Rust CLI that supervises local dev servers and idle-kills them based on real traffic
+- [**amharicTokenizer**](https://github.com/Biruk-gebru/amharicTokenizer): how LLM tokenizers handle the Ethiopic script
+- [**eda-IOU-**](https://github.com/Biruk-gebru/eda-IOU-): offline-first Flutter expense splitter with graph-based debt simplification
+- [**rust-analyzer #21874**](https://github.com/rust-lang/rust-analyzer/pull/21874): merged PR moving a code assist to AST-aware editing
+
+---
+
 ### GitHub stats
 
 <div align="center">
@@ -53,4 +64,4 @@ Python to TypeScript to Flutter. I go wherever the stack needs to go.
 
 ---
 
-`birukjember2004@gmail.com` · [linkedin.com/in/biruk-g-jember](https://www.linkedin.com/in/biruk-g-jember/) · [birukjember.dev](https://birukjember.dev)
+`birukjember2004@gmail.com` · [linkedin.com/in/biruk-g-jember](https://www.linkedin.com/in/biruk-g-jember/) · [birukjember.tech](https://birukjember.tech)
